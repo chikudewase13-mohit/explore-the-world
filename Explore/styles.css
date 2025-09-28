@@ -1,0 +1,101 @@
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and global styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Transparent Navbar */
+.navbar.bg-transparent {
+    background-color: rgba(255, 255, 255, 0.5) !important; 
+    backdrop-filter: blur(5px); 
+    position : sticky;
+}
+
+.navbar-brand, .nav-link {
+    color: #333 !important; 
+}
+
+.nav-link:hover {
+    color: #007bff !important; 
+}
+
+/* Carousel image styling */
+.carousel-item img {
+    height: 500px; 
+    object-fit: cover; 
+    width: 100%; 
+}
+
+
+/* Section styles */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+/* Card styles */
+.card {
+    margin-bottom: 20px;
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    text-decoration: none;
+}
+
+/* Card styles */
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px; 
+    overflow: hidden; 
+    transition: all 0.3s ease; 
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card:hover {
+    transform: translateY(-15px); 
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25); 
+    text-decoration: none;
+}
+
+.card-body {
+    text-align: center;
+}
+
+.card-title {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #555; 
+}
+
+
+.card-body {
+    text-align: center;
+}
+
+/* Spacing */
+#cards {
+    margin-top: 100px; 
+}
